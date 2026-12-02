@@ -5,11 +5,9 @@
 
 <!-- <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=hiiell" alt="hiiell" /></a> </p> -->
 
-- 🔭 I’m currently working on [joybot](https://github.com/hiiell/Joy-bot)
-
 - 🌱 I’m currently learning **C++, Python, Rust**
 
-- 👨‍💻 All of my projects are available at [https://hiiell.github.io/projects.html](https://hiiell.github.io/projects.html)
+- 👨‍💻 All of my projects are available at [https://hiiell.my.id/projects.html](https://hiiell.github.io/projects.html)
 
 - 📫 How to reach me **hilalunivers08@gmail.com**
 
