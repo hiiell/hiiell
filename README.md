@@ -9,7 +9,7 @@
 
 - 👨‍💻 All of my projects are available at [https://hiiell.my.id/projects.html](https://hiiell.github.io/projects.html)
 
-- 📫 How to reach me **hilalunivers08@gmail.com**
+- 📫 How to reach me **hilalalr@gmail.com**
 
 - 📄 Know about my experiences [https://hiiell.github.io/](https://hiiell.github.io/)
 
