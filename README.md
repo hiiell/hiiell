@@ -22,9 +22,10 @@ Computer Science Enthusiast
 
 <b>My GitHub Stats</b>
 
-<a href="http://www.github.com/hiiell"><img src="https://github-readme-stats.vercel.app/api?username=hiiell&show_icons=true&hide=stars,prs,issues,&count_private=true&title_color=14b8a6&text_color=ffffff&icon_color=a855f7&bg_color=1c1917&hide_border=true&show_icons=true" alt="hiiell's GitHub stats" /></a>
+<a href="https://github.com/hiiell">
+  <img src="https://github-stats-extended.vercel.app/api?username=hiiell&show_icons=true&hide=stars,prs,issues&count_private=true&title_color=14b8a6&text_color=ffffff&icon_color=a855f7&bg_color=1c1917&hide_border=true" />
+</a>
 
 <a href="http://www.github.com/hiiell"><img src="https://github-readme-streak-stats.herokuapp.com/?user=hiiell&stroke=ffffff&background=1c1917&ring=14b8a6&fire=14b8a6&currStreakNum=ffffff&currStreakLabel=14b8a6&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
 
-![TOP Linguagens](https://github-readme-stats.vercel.app/api/top-langs/?username=UTILIZADOR&layout=compact&theme=dracula)
-
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=hiiell&layout=compact&theme=dracula)
