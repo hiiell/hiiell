@@ -5,7 +5,7 @@ Computer Science Enthusiast
 ---------------------------
 
 * 🌍  I'm based in Earth
-* 🖥️  See my portfolio at[](http://hiiell.my.id)[](https://hiiell.my.id)
+* 🖥️  See my portfolio at [http://hiiell.my.id](https://hiiell.my.id)
 * ✉️  You can contact me at [hilalalr08@gmail.com](mailto:hilalalr08@gmail.com)
 * 🧠  I'm currently learning C, C++, Rust, Java, Python \[ NumPy, SciPy, Pandas \]
 * 👥  I'm looking to collaborate on EEEVVVEEERRRYYYTTTHHHIINGGG
