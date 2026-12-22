@@ -8,7 +8,7 @@ Computer Science Enthusiast
 * 🖥️  See my portfolio [here](https://hiiell.my.id)
 * ✉️  You can contact me at [hilalalr08@gmail.com](mailto:hilalalr08@gmail.com)
 * 🧠  I'm currently learning C, C++, Rust, Java, Python \[ NumPy, SciPy, Pandas \]
-* 👥  I'm looking to collaborate on EEEVVVEEERRRYYYTTTHHHIINGGG
+* 👥  I'm looking to collaborate on EEEVVVEEERRRYYYTTTHHHIINGGGGGGGGGGGGG
 * 💬 Ask me about programming, computer science, technology, instagram and etc.
 
 <p align="left">
